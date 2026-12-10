@@ -18,6 +18,45 @@ export type Contribution = {
 /** Merged first, then in review; newest first within each. */
 export const contributions: Contribution[] = [
   {
+    id: "undici-6175",
+    project: "undici",
+    repo: "nodejs/undici",
+    about: "Node.js HTTP client · powers Node's built-in fetch",
+    pr: 6175,
+    title: "docs: correct the dns interceptor maxTTL and maxItems descriptions",
+    summary:
+      "The DNS interceptor's docs gave maxTTL a default of 0 (“use the record's TTL”) and said maxItems evicts the oldest entries. In the code, maxTTL defaults to 10 s and caps every record, and a full cache stops caching new hostnames. The docs now match, checked against a local server. Shipped in undici v8.14.1.",
+    status: "merged",
+    date: "Dec 2026",
+    lang: "Docs",
+  },
+  {
+    id: "prometheus-20394",
+    project: "Prometheus",
+    repo: "prometheus/prometheus",
+    about: "Monitoring system and time-series database · CNCF",
+    pr: 20394,
+    title: "discovery/ovhcloud: do not drop VPS servers that have a keymap set",
+    summary:
+      "OVHcloud service discovery decoded a VPS's keymap as a list, but the API returns a string, so every VPS with a keyboard layout set failed to decode and dropped out of discovery. It's now decoded as a string, with test data that fails on main without the fix.",
+    status: "merged",
+    date: "Nov 2026",
+    lang: "Go",
+  },
+  {
+    id: "ruxailab-2591",
+    project: "RUXAILAB",
+    repo: "ruxailab/RUXAILAB",
+    about: "Remote usability-testing lab",
+    pr: 2591,
+    title: "fix(user-test): skip the consent for a returning participant who already accepted it",
+    summary:
+      "Participants returning to a study had to accept the consent again. A new navigation step decides where Start leads from their saved answer.",
+    status: "merged",
+    date: "Nov 2026",
+    lang: "JavaScript",
+  },
+  {
     id: "headlamp-8263",
     project: "Headlamp",
     repo: "kubernetes-sigs/headlamp",
@@ -67,6 +106,45 @@ export const contributions: Contribution[] = [
     status: "merged",
     date: "Oct 2026",
     lang: "TypeScript",
+  },
+  {
+    id: "prometheus-20393",
+    project: "Prometheus",
+    repo: "prometheus/prometheus",
+    about: "Monitoring system and time-series database · CNCF",
+    pr: 20393,
+    title: "promtool: skip staleness markers in tsdb dump-openmetrics",
+    summary:
+      "The dump promised to leave out staleness markers but printed them as NaN samples. Backfilled, they became real NaNs, so rate() and increase() missed counter resets and could go negative. The dump now skips them. Fixes #13747.",
+    status: "in-review",
+    date: "Nov 2026",
+    lang: "Go",
+  },
+  {
+    id: "undici-6174",
+    project: "undici",
+    repo: "nodejs/undici",
+    about: "Node.js HTTP client · powers Node's built-in fetch",
+    pr: 6174,
+    title: "fix(mock): honor flushInterval in SnapshotRecorder auto-flush",
+    summary:
+      "The snapshot recorder ignored its documented flushInterval: it flushed every second, stacked an uncleared timer per recording, and kept writing after close(), even in playback mode. Auto-flush now runs one timer at flushInterval and close() cancels it. Picks up an approved PR that had stalled on a Windows CI failure.",
+    status: "in-review",
+    date: "Nov 2026",
+    lang: "JavaScript",
+  },
+  {
+    id: "undici-6173",
+    project: "undici",
+    repo: "nodejs/undici",
+    about: "Node.js HTTP client · powers Node's built-in fetch",
+    pr: 6173,
+    title: "fix(mock): accept RegExp and function origins with ignoreTrailingSlash",
+    summary:
+      "With ignoreTrailingSlash on, MockAgent.get() threw a TypeError for RegExp and function origins, because it called .replace() on them. It now strips the slash from string origins only, with a test per matcher type.",
+    status: "in-review",
+    date: "Nov 2026",
+    lang: "JavaScript",
   },
   {
     id: "meshery-22835",
@@ -119,19 +197,6 @@ export const contributions: Contribution[] = [
     status: "in-review",
     date: "Oct 2026",
     lang: "TypeScript",
-  },
-  {
-    id: "ruxailab-2591",
-    project: "RUXAILAB",
-    repo: "ruxailab/RUXAILAB",
-    about: "Remote usability-testing lab",
-    pr: 2591,
-    title: "fix(user-test): skip the consent for a returning participant who already accepted it",
-    summary:
-      "Participants returning to a study had to accept the consent again. A new navigation step decides where Start leads from their saved answer.",
-    status: "in-review",
-    date: "Nov 2026",
-    lang: "JavaScript",
   },
 ];
 
