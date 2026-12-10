@@ -62,7 +62,7 @@ export const experience: Role[] = [
       "Developed credit-customer APIs with phone-number masking, role-based filtering and safer response handling; evolved PostgreSQL schemas through 10+ Knex migrations and transactional queries.",
       "Fixed 20+ production bugs, refactored duplicated logic, and improved error handling and Swagger/OpenAPI documentation across REST services.",
     ],
-    stack: ["nodejs", "express", "postgresql", "knex", "aws-sns", "joi", "rest", "openapi"],
+    stack: ["nodejs", "express", "postgresql", "knex", "transactions", "aws-sns", "joi", "rest", "openapi"],
     logo: "/assets/logos/indhanpay.webp",
   },
   {

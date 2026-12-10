@@ -61,7 +61,7 @@ export const projects: Project[] = [
       "Scaling out without code changes: with 2 APIs and 2 workers behind nginx, the same load test went from 86% to 100% of runs admitted and run latency p95 from 34.8 s to 5.6 s.",
       "Cognitive Mode's classifier turns noisy 14-channel EEG windows into a stable three-class workload signal: band-pass, notch and common-average reference, then band powers, differential entropy and Hjorth parameters, reduced by PCA for an RBF-kernel SVM.",
     ],
-    stack: ["typescript", "nodejs", "fastify", "react", "vite", "tailwind", "postgresql", "redis", "bullmq", "sse", "docker", "opentelemetry", "playwright", "llm-apis", "multi-agent", "ollama", "python", "fastapi", "scikit-learn"],
+    stack: ["typescript", "nodejs", "fastify", "react", "vite", "tailwind", "tanstack-query", "zustand", "monaco", "postgresql", "redis", "bullmq", "sse", "webhooks", "docker", "gvisor", "opentelemetry", "playwright", "k6", "github-actions", "llm-apis", "multi-agent", "tool-calling", "ollama", "python", "fastapi", "scikit-learn"],
     links: { github: "https://github.com/tejasvasingh2004/Tejasva_BCI_Cognitive-state-aware-multi-agent-system" },
     media: {},
     aiSystem: "neuroflow",
@@ -178,7 +178,7 @@ export const projects: Project[] = [
     challenges: [
       "Getting deletes right: merging and redistributing underfull nodes while keeping keys and child pointers consistent all the way up to the root.",
     ],
-    stack: ["java", "spring-boot", "db-internals", "rest", "javascript", "html-css"],
+    stack: ["java", "spring-boot", "db-internals", "transactions", "rest", "javascript", "html-css"],
     links: { github: "https://github.com/tejasvasingh2004/Database_Project" },
     media: {},
     facts: [
@@ -248,7 +248,7 @@ export const projects: Project[] = [
       "Admin content management shows what a change affects before a title is deleted or updated.",
       "Only services touch the database or the mocks, so each mock service could be replaced by a real one without changing the UI.",
     ],
-    stack: ["typescript", "nextjs", "react", "postgresql", "sql", "schema-design", "joi", "tailwind"],
+    stack: ["typescript", "nextjs", "react", "postgresql", "sql", "schema-design", "transactions", "joi", "tailwind"],
     links: { github: "https://github.com/Sahil1337/reel-house", live: "https://reel-house-beryl.vercel.app" },
     media: {},
     note: "Team project for a DBMS course. The role above describes my part.",
