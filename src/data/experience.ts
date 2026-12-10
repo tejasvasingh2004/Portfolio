@@ -1,4 +1,5 @@
 import type { SkillId } from "./skills";
+import { mergedCount } from "./openSource";
 
 export type Role = {
   id: string;
@@ -20,17 +21,18 @@ export const experience: Role[] = [
     id: "open-source",
     org: "Open source",
     orgShort: "OSS",
-    title: "Contributor — Kubernetes SIGs, Meshery, Jitsi and more",
+    title: "Contributor — Prometheus, Node.js undici and more",
     period: "Oct 2026 – Present",
     current: true,
     mode: "Remote · upstream pull requests",
-    summary: "Bug fixes with tests in established open-source projects, from Kubernetes tooling to browser extensions.",
+    summary: "Bug fixes with tests, and docs checked against the code, in established open-source projects from Prometheus and Node.js to browser extensions.",
     points: [
-      "4 pull requests merged upstream in a month, including a Windows fix to Headlamp, the Kubernetes SIGs desktop app, merged the day after it was opened.",
-      "Fixed state collisions in Reticle's TanStack Query adapter, a player-readiness race in the Improve YouTube extension, and plugin scaffold docs in Tabularis.",
-      "In review: three Meshery (CNCF) server fixes for unchecked request errors, leaked HTTP connections and a startup error check, plus accessibility and UX fixes in Jitsi Meet and RUXAILAB.",
+      `${mergedCount} pull requests merged upstream since October: Prometheus, Node.js undici, Headlamp (Kubernetes SIGs), RUXAILAB, Reticle, Improve YouTube and Tabularis.`,
+      "Fixed Prometheus's OVHcloud service discovery, which dropped every VPS with a keyboard layout set, and corrected undici's DNS-interceptor docs (shipped in v8.14.1).",
+      "Fixed console windows popping up in Headlamp's Windows app (merged the day after it was opened), state collisions in Reticle's TanStack Query adapter and a player-readiness race in Improve YouTube.",
+      "In review: a promtool staleness-marker fix in Prometheus, two mock-agent fixes in undici, three Meshery (CNCF) server fixes and an accessibility fix in Jitsi Meet.",
     ],
-    stack: ["typescript", "javascript", "react", "git"],
+    stack: ["go", "typescript", "javascript", "react", "git"],
   },
   {
     id: "nit-bhopal",

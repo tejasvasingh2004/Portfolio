@@ -6,7 +6,7 @@ import { OpenSourceList } from "@/sections/OpenSource";
 export const metadata: Metadata = {
   title: "Experience",
   description:
-    "Open-source fixes merged into Headlamp (Kubernetes SIGs) and more; research at NIT Bhopal on multilingual vision-language models; backend internships at IndhanPay and E-NOTEBOOK.",
+    "Open-source fixes merged into Prometheus, Node.js undici, Headlamp (Kubernetes SIGs) and more; research at NIT Bhopal on multilingual vision-language models; backend internships at IndhanPay and E-NOTEBOOK.",
   alternates: { canonical: "/experience" },
 };
 
