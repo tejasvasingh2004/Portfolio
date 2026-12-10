@@ -32,6 +32,6 @@ export const achievements: Achievement[] = [
     id: "problem-solving",
     event: "Problem solving",
     result: "200+ problems solved",
-    detail: "Across LeetCode, CodeChef and GeeksforGeeks.",
+    detail: "178 on LeetCode, including 104 Medium and 13 Hard; the rest on CodeChef and GeeksforGeeks.",
   },
 ];
