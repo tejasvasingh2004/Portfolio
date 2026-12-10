@@ -37,7 +37,7 @@ export const projects: Project[] = [
     problem:
       "Most AI assistants and code agents are a prompt loop inside a web request: they block the server while the model runs, fail outright when a provider has an outage, and let the model write into your repository unchecked.",
     solution:
-      "A TypeScript monorepo where every request — from the UI, an API key or the OpenAI-compatible endpoint — becomes a persisted run. A Fastify API queues it in BullMQ; a worker routes it to the smallest reliable of six execution strategies, calls models through a provider-independent Model Gateway and tools through a validated, authorized Tool Runtime, and streams real execution events back to the React workspace. The Code workspace is an AI IDE built on the same runtime, not a second backend.",
+      "A TypeScript monorepo (15 packages, 120+ REST and SSE endpoints) where every request — from the UI, an API key or the OpenAI-compatible endpoint — becomes a persisted run. A Fastify API queues it in BullMQ; a worker routes it to the smallest reliable of six execution strategies, calls models through a provider-independent Model Gateway and tools through a validated, authorized Tool Runtime, and streams real execution events back to the React workspace. The Code workspace is an AI IDE built on the same runtime, not a second backend.",
     role: "Designed and built the platform end to end: shared contracts, API, workers, orchestrator, Model Gateway, tool runtime, sandbox, React workspace and the test suites.",
     features: [
       "AI workspace: routed agents, multiple models, tools, bounded memory, live execution events and an optional inspector",
@@ -47,6 +47,7 @@ export const projects: Project[] = [
       "OpenAI-compatible POST /v1/chat/completions, TypeScript and Python SDKs, and signed webhooks",
       "Bring-your-own provider keys with envelope encryption (AES-256-GCM) and per-workspace dollar budgets",
       "Optional Cognitive Mode: an EEG workload estimate caps the strategy, model and answer length",
+      "338 tests, including integration tests against real PostgreSQL, Redis, BullMQ, Git and Docker and 18 Playwright end-to-end flows, all run in CI",
     ],
     decisions: [
       "Long work never runs in a request handler: Fastify persists and enqueues, BullMQ workers execute, and Redis carries events back over SSE and WebSocket.",
@@ -69,7 +70,7 @@ export const projects: Project[] = [
     facts: [
       { label: "Agent tools", value: "27" },
       { label: "Strategies", value: "6" },
-      { label: "Tests", value: "300+" },
+      { label: "Tests", value: "338" },
     ],
   },
   {
