@@ -3,7 +3,7 @@ import { Section, Tag } from "@/components/ui/primitives";
 
 export function OpenSourceList() {
   return (
-    <Section title={`Open source · ${mergedCount} merged`} id="open-source">
+    <Section title={`Open source · ${mergedCount} merged`} id="pull-requests">
       <ul className="space-y-2">
         {contributions.map((c) => (
           <li key={c.id}>
